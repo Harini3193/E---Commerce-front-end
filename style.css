@@ -1,0 +1,256 @@
+.container{
+    display:grid;
+    grid-template-areas: 
+              "headder headder headder"
+              "sidebar main main"
+              "footer footer footer" ;
+    grid-template-rows:60px 1fr 60px;
+    grid-template-columns:200px 1fr 1fr;
+    font-family:Arial, Helvetica, sans-serif;
+    height:100vh;
+    width:100vw;
+    margin:0px;
+}
+.headder{
+    grid-area: headder;
+    background: #f73434;
+    color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.sidebar {
+    grid-area:sidebar;
+    background-color:bisque;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.sidebar li:hover {
+    background-color: black;
+    color:aquamarine;
+}
+.content {
+    grid-area: main;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    background: #fff;
+}
+
+/* Product Cards */
+.product {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    background: #fafafa;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: #f73434;;
+    color:black;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+.about-container {
+    grid-area: main;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .about-container h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 20px;
+  }
+
+  .about-container p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  /* Grid layout for about page */
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .about-item {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    height: 280px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .about-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .about-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .about-item h3 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+  }
+
+  .about-item p {
+    font-size: 14px;
+    color: #555;
+  }
+  body{
+    background-color:beige;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+h1{
+    color:saddlebrown;
+}
+h2{
+    color: crimson;
+}
+ img{
+    width: 200px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.box{
+    background-color: azure;
+    width: 350px;
+    margin: 75px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px 10px darkslateblue;
+}
+input{
+    width: 80%;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 3px solid lightseagreen ;
+}
+button{
+    background-color:bisque;
+    color:black;
+    padding: 10px;
+    border-radius: 5px;
+    width:25%;
+    cursor: pointer;
+}
+button:hover{
+    background-color:lightgray;
+}
+.login-signup-content {
+    grid-area: main;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+  }
+
+
+/* Login/Signup Form */
+.auth-container {
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 20px;
+  background: #fff;
+  width: 300px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+/* Input fields */
+.auth-container input {
+  display: block;
+  width: 90%;
+  padding: 10px;
+  margin: 10px auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Button */
+.auth-container button {
+  background: #333;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.auth-container button:hover {
+  background: #555;
+}
+
+/* Text and links */
+.auth-container p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.auth-container a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}

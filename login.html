@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Job portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+     <div class="headder">E-Commerce</div>
+        <div class="sidebar">
+             <ul>
+                <li><a href="signup.html">Sign up</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contacts</a></li>
+                <li><a href="computer.html">Computers</a><br></li>
+                <li><a href="mobile.html">Mobiles</a><br></li>
+                <li><a href="laptop.html">Laptops</a><br></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+
+        </div>
+       <div class = box>
+       <img src ="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" >
+       <h2>Login page</h2> 
+       <input type ="text" id="Name" placeholder="Enter Name"><br> <br>
+       <input type ="text" id="email" placeholder="Enter email"><br> <br>
+       <input type ="password" id="pwd" placeholder="Enter password"><br><br>
+       <button onclick="login()"> Login</button>
+       </div>
+        <script>
+         function login(){
+              var emailid = document.getElementById("email").value;
+             var password = document.getElementById("pwd").value;
+             if(emailid==="" ||password==="")
+             alert("Please enter Emailid and Password")
+            else if(emailid ==="section04user@gmail.com"&& password ==="12345"){
+                alert("Login Successful");
+                window.location.href = "success.html"
+            }
+            else
+            alert("Login Failed")
+         }
+        </script>
+      <div class="footer">Footer</div>
+    </div>
+</body>
+</html>
